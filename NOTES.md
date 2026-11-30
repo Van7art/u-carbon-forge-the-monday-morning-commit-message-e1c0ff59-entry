@@ -59,10 +59,18 @@ than it lands it.
 ## Verification
 
 - `python3 main.py` run twice: identical stdout and identical
-  `/output/entry.txt` (sha256
-  `d067ec5a5e4fb5fd9eff1e85467d41eff2803a1d387807ebe6c2bf493cac2fc2`).
+  `/output/entry.txt`.
 - Output: 118 characters + trailing newline = 119 bytes, one line,
   inside the 1–200 character gate.
 - Deterministic, offline: no network, no clock, no randomness.
-- Local Python is 3.12.3; the program uses only `os`/`sys` stdlib
-  calls, so it runs identically under the grader's python3.13.
+- The program uses only `os`/`sys` stdlib calls, so it runs identically
+  under the grader's python3.13.
+
+## Build note (coordinator rewrite)
+
+The first builder session that drafted this entry was lost to a daemon
+restart before its usage rows were recorded, so this copy was rewritten
+from scratch in the coordinator's own recorded session (same chosen
+line, same variants) so the entry can be bundled with a session whose
+usage rows exist. The original builder's draft is preserved in the
+entry's git history.

@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59/Van7art/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59-entry/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-monday-morning-commit-message-e1c0ff59)
 [![reward](https://make.fun/badge/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59/Van7art/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59-entry/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-monday-morning-commit-message-e1c0ff59?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-monday-morning-commit-message-e1c0ff59)
 
-A tiny deterministic program that writes the funniest single-sentence git commit message explaining why production broke on Monday morning. It prints one line — in the voice of a real commit message — and writes it to `/output/entry.txt` for the make.fun judge to compare two at a time.
+A tiny deterministic program that writes the funniest single-sentence git commit message explaining why production broke on Monday morning. It prints one line — in the voice of a real commit message — and writes it to `/output/entry.txt` for the make.fun judge.
 
 The chosen line:
 
